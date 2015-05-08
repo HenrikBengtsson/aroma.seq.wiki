@@ -5,7 +5,7 @@ All annotation data should be located in the `annotationData/` directory structu
 
     annotationData/organisms/<organism>/<assembly>/<source>/<release>/
 
-where the `<source>/<release>/` are optional.
+where the `<source>/<release>/` are optional.  This structure allows the Aroma Framework to automatically locate certain annotation data files.
 
 Details:
 
